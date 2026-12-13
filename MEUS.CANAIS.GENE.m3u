@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TV CONCÓRDIA HD"
+https://tv03.zas.media:1936/concordia/concordia/playlist.m3u8
+#EXTINF:-1 tvg-id="TV CULTURAL HD"
+https://video.kingcast.com.br/p.php?c=culturaltvhd&autoplay=1&mudo=1
+#EXTINF:-1 tvg-id="TV HORIZONTE HD"
+https://tvhorizonte.brasilstream.com.br/hls/tvhorizonte/index.m3u8
