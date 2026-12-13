@@ -1,0 +1,45 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TV CONCÓRDIA HD"
+https://tv03.zas.media:1936/concordia/concordia/playlist.m3u8
+#EXTINF:-1 tvg-id="TV CULTURAL HD"
+https://video10.logicahost.com.br/culturaltvhd/culturaltvhd/main_stream.m3u8
+#EXTINF:-1 tvg-id="TV HORIZONTE HD"
+https://tvhorizonte.brasilstream.com.br/hls/tvhorizonte/index.m3u8
+#EXTINF:-1 tvg-id="TV NOVA ERA HD"
+https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/chunklist_w1829387962.m3u8
+#EXTINF:-1 tvg-id="UNITV HD"
+https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8
+#EXTINF:-1 tvg-id="SBT SC HD"
+https://customer-nqp6akcgygwktc9u.cloudflarestream.com/57d1abf5426d345be0feddef6afc6dd3/manifest/stream_tdf5c1ab154111727bc2671ab4bc53fc7_r2076776166.m3u8
+#EXTINF:-1 tvg-id="TV BRASIL HD"
+https://tvbrasil-stream.ebc.com.br/EBC_HD-avc1_2300000=10000.m3u8
+#EXTINF:-1 tvg-id="TV BAND HD"
+https://dai.google.com/linear/hls/pa/event/f0Tz47QTSQy_RsfSP_WcSA/stream/1ce39991-3e22-470a-80ca-e1742c561eee:SCL2/variant/7f6c6497a9e14125a6473c781cac68d1/bandwidth/5166400.m3u8
+#EXTINF:-1 tvg-id="TV CULTURA HD"
+https://player-tvcultura.stream.uol.com.br/live/tvcultura_lsd.m3u8
+#EXTINF:-1 tvg-id="TV CAMARA HD"
+https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1 tvg-id="Nature Time Brasil ao vivo"
+https://amg01576-amg01576c12-plex-us-11251.playouts.now.amagi.tv/1080p-cc-por/index.m3u8
+#EXTINF:-1 tvg-id="TV FUTURA HD"
+https://tv.unisc.br/hls/test.m3u8
+#EXTINF:-1 tvg-id="TV GALEGA HD"
+https://cdn.live.br1.jmvstream.com/w/LVW-8538/LVW8538_KBtZ9UMIZn/chunklist.m3u8
+#EXTINF:-1 tvg-id="TV RECORD NEWS HD"
+https://run-rnw-rn.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8
+#EXTINF:-1 tvg-id="TV CANAL GOV HD"
+https://canalgov-stream.ebc.com.br/GOV-avc1_1800000=10000.m3u8
+#EXTINF:-1 tvg-id="TV PAMPA HD"
+https://video04.logicahost.com.br/tvpampa/tvpampa/main_stream.m3u8
+#EXTINF:-1 tvg-id="TVE RS HD"
+https://streaming.procergs.com.br:8443/tve/smil:tve-s.smil/chunklist_w310699138_b5728000.m3u8
+#EXTINF:-1 tvg-id="RTP3 HD"
+https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/chunklist_b2540000_DVR_slpor.m3u8
+#EXTINF:-1 tvg-id="TV PONTO JUS HD"
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797217571/ei/wwgfa_OrJu6fobIPzaC1uQg/ip/2804:30c:3828:6200:ad59:8e3b:d183:7e22/id/kCyGQEcQv6c.1/itag/270/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr1---sn-u25-o8ue6.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/bui/AZIlyCgkZKsYxQUwutwcKkBJUSxuNNIyXirZUzHr-vzRI3SoazMmD22dDWLRD88BI5Eqv6T_kE6JUcuX/spc/nfZ8ZoWTDDMaLzbZo0KCpZIhLkHjGhu6GfvsJidgBGVDJsJ0nwAC1vZjv-Ma/vprv/1/reg/0/playlist_type/DVR/initcwndbps/2505250/met/1797195972,/mh/48/mm/44/mn/sn-u25-o8ue6/ms/lva/mv/m/mvi/1/pl/45/rms/lva,lva/dover/13/pacing/0/epbp/1/short_key/1/keepalive/yes/fexp/51565115,52338434/mt/1797195412/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgovp,rqh,xpc,playlist_duration,manifest_duration,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRgIhAOotfm8VvUrQMXGORKPiE7nMLQFl0tOegDtXmRXIfQsNAiEAtir40StsOLlZY6YUivh4GKQseIoIqKBJJftUMNyDfGM%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRgIhAI4MYwqxcYbwdErBF_Eq7EQ7Udn1JdX4GqWRxgfgaTSfAiEAySm6ja4ihonYmsPwnXKuIBSFPHhipKsFAOK7e7WbeM0%3D/playlist/index.m3u8
+#EXTINF:-1 tvg-id="TVJUSTIÇA HD"
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1797218838/ei/tg0fa_uqCK6y1sQPvunBkA8/ip/2804:30c:3828:6200:ad59:8e3b:d183:7e22/id/XfwDB9udBLw.2/itag/270/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgovp/gir%3Dyes%3Bitag%3D137/rqh/1/hls_chunk_host/rr2---sn-u25-o8ue6.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/bui/AZFAFb8eaaoxE16W48M4njeDC4cc5iOf11Le0sH8zjNBPk1ORDNbCAMYOaDusuXtWhReGBeBmKt6xmOe/spc/nfZ8ZjIoUfB0x6kT7a5dhbmNJhXJz_8hAfVeRfZzQWLGUsSmdrecdycnWBgC/vprv/1/reg/0/playlist_type/DVR/initcwndbps/2031750/met/1797197238,/mh/oq/mm/44/mn/sn-u25-o8ue6/ms/lva/mv/m/mvi/2/pl/45/rms/lva,lva/dover/13/pacing/0/epbp/1/short_key/1/keepalive/yes/fexp/51565115,52338434/mt/1797196620/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgovp,rqh,xpc,playlist_duration,manifest_duration,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgBvrFGyYgqY2AB3FngJS-h7sMv7kwRUoyFuQ1PLr8V9UCIQD48ogwZTJbb9VfYcBG85yZR2UUj7hfZPXWD3ADm0S8SQ%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRAIgQDx3gtu8PSh1Z2lK62AzNQOQJuEHhRzLwv3XT_itVKACIGLNe134l0ih1esCuaBJzpVB2S8qJm4fGOBZRq7pw5Yd/playlist/index.m3u8
+#EXTINF:-1 tvg-id="TV GAZETA HD"
+https://live.eu-north-1b.cf.dmcdn.net/sec2(IGhFp2ugbzhD5oYja9Sax4zRRtVpyBLYiYXozDf4O4P-U-zNLlL7mOQVey2zpLy2sEhvu74Mpjx3K6RBoQAV4BIsIBWphFeACVsU-Ta9B0VPA2THcidGaEde-9GNKXXrd21_i-Fp_SH70to6UYHtJKGWGaEFuPx8MdVZ_j_63iVgiiGUNHGQZZ-NxrWpXlqF)/dm/001/3/x9xwtpy/s/live-h264-1080.m3u8
+#EXTINF:-1 tvg-id="TV PANORAMA HD"
+https://tv02.zas.media:1936/panorama/panorama/chunklist_w216566735.m3u8
